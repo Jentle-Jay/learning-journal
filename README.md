@@ -9,3 +9,8 @@
 ## Day 3 Learning
 - Learned git log
 - Understood commit history
+
+## Goals
+- Learn Git deeply
+- Build real projects
+- Practice daily
